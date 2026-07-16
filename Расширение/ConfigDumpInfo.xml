@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Контрагенты" id="4ad2b69b-ea29-486c-a91f-b92f7c1db143" configVersion="06d1d7a17449d6541409d64fcb62c8fb5178975a">
+			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="179ad80a-38b9-4e4e-9e24-c36e44642853"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура" id="f561b997-f02e-4ef2-a85c-bc4ea9446ba3" configVersion="babfa60d1e8eed34210822e0472f37eae66ac18a">
+			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="0fc267ed-c4b6-49ac-b13e-9f167df91fe3"/>
+		</Metadata>
+		<Metadata name="CommonModule.КАЕ_ОтчетыКлиент" id="50ea1630-db8f-4482-9172-eb78816fbf85" configVersion="e6baf5a4f6b3cbda0c624b770ac324d3bcefed7f"/>
+		<Metadata name="Configuration.ПримерПередачиФайлаВОтчет" id="bb2df0e9-c6d6-4ca4-bfaf-356ffc35b1f3" configVersion="85f6f35d67ef7ae40ddbeed92bc08f0757e647ef"/>
+		<Metadata name="DefinedType.ИНН" id="5edcc83f-f00f-44ae-9c4e-ce3e93096f6a" configVersion="aa78a6061671dc0eef94776182c758c8d6879d75"/>
+		<Metadata name="Language.Русский" id="afcfcff9-8cc9-433f-b5e9-c8e60a1e8816" configVersion="3870d2722b9a5a6df05ff46c16127df7763c852b"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
